@@ -1,4 +1,4 @@
-# ¡Hola! Soy Eduardo Gómez Blanco (Egobian) 👋
+# ¡Hola! Soy Eduardo Gómez Blanco (Egobiian) 👋
 
 ### Senior Developer | Diseñador de Videojuegos | Entusiasta de la IA
 
